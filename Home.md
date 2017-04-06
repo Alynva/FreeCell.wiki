@@ -1,4 +1,4 @@
-# Membros
+## Membros
 
 Professor:
 * Roberto Ferrari
@@ -9,4 +9,4 @@ Alunos:
 * Matheus Bortoleto (726570)
 * Rafael Sales (726583)
 
-# Proposta do trabalho
+## Proposta do trabalho
