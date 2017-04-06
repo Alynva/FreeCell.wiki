@@ -1,4 +1,8 @@
-1. [O Jogo](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#OJogo)
+1. [O Jogo](#o-jogo)
+1. [Estrutura de Dados: Pilha](#estrutura-de-dados-pilha)
+1. [Arquitetura](#arquitetura)
+1. [Lógica do Jogo](#l%C3%B3gica-do-jogo)
+1. [Conclusões](#conclus%C3%B5es)
 
 ## O Jogo
 
