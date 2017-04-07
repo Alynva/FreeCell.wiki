@@ -1,5 +1,8 @@
-## Autores
+## Conteúdo
+1. [Autores](#autores)
+1. [Proposta do Jogo](#proposta-do-jogo)
 
+## Autores
 Instrutor:
 * Roberto Ferrari Junior
   * Site: http://www2.dc.ufscar.br/~ferrari/
