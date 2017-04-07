@@ -2,3 +2,8 @@
   * [Autores](https://github.com/Alynva/FreeCell/wiki#autores)
   * [Proposta do Jogo](https://github.com/Alynva/FreeCell/wiki#proposta-do-jogo)
 * [Documentação](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o)
+  * [O Jogo](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#o-jogo)
+  * [Estrutura de Dados: Pilha](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#estrutura-de-dados-pilha)
+  * [Arquitetura](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#arquitetura)
+  * [Lógica do Jogo](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#l%C3%B3gica-do-jogo)
+  * [Conclusões](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#conclus%C3%B5es)
