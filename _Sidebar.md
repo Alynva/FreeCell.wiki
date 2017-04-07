@@ -7,3 +7,4 @@
   * [Arquitetura](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#arquitetura)
   * [Lógica do Jogo](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#l%C3%B3gica-do-jogo)
   * [Conclusões](https://github.com/Alynva/FreeCell/wiki/Documenta%C3%A7%C3%A3o#conclus%C3%B5es)
+* [EDGames](#edgames)
