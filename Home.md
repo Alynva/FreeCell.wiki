@@ -11,15 +11,19 @@ Alunos:
 * Alisson Nunes Vieira Amancio
   * R.A.: 725862
   * E-mail: alynva@gmail.com
+  * GitHub: @Alynva
 * Gabriel de Souza Alves
   * R.A.: 726515
   * E-mail: 
+  * GitHub: @CptSpookz
 * Matheus Bortoleto da Silva
   * R.A.: 726570
   * E-mail: 
+  * GitHub: @explodingnuggets
 * Rafael Sales Pavarina
   * R.A.: 726583
   * E-mail:
+  * GitHub: @rsaless
 
 ## Proposta do Jogo
 
